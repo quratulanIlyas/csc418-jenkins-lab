@@ -81,9 +81,3 @@ pipeline {
         }
     }
 }
-
-
-<ElicitationsGroup message="Once all 6 files are committed on GitHub:">
-  <Elicitation label="Ready for Task 4" query="All 6 files are committed on GitHub. Give me the steps for Task 4 in Jenkins."/>
-  <Elicitation label="Wrong folder path" query="I accidentally put one of the files in the wrong folder on GitHub. How do I fix it?"/>
-</ElicitationsGroup>
