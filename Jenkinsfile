@@ -81,7 +81,7 @@ pipeline {
         }
     }
 }
-```[cite: 9]
+
 
 <ElicitationsGroup message="Once all 6 files are committed on GitHub:">
   <Elicitation label="Ready for Task 4" query="All 6 files are committed on GitHub. Give me the steps for Task 4 in Jenkins."/>
